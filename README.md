@@ -1,3 +1,5 @@
+
+
 # Sarcasm Subtype-Specific Reasoning in Dialogue with Multimodal Cues Using Large Language Models
 
 This repository contains the dataset and code for our CIKM 2025 paper.
@@ -34,7 +36,7 @@ If `"sarcasm": true`, the entry specifies both the **sarcasm subtype** and a **g
 
 ## 2. Steps to use the model
 - We used **Qwen2.5-7B-Instruct**, **LLaMA3.1-8B-Instruct**, **Gemma2-9B-it**, and **Qwen2.5-7B-VL-Instruct** models on the SSRD dataset and evaluated the generated sentences for sarcasm subtype.
-- All generated sentences and evaluation metric scores for eacl model are stored as `.csv` files within respective folders.
+- All generated sentences and evaluation metric scores for each model are stored as `.csv` files within respective folders.
 
 ```
 model/
@@ -128,4 +130,3 @@ The fine-tuned models from this study are publicly available on Hugging Face.
 | **Llama-3.1-8B-Instruct SSRG** | [![Checkpoint](https://img.shields.io/badge/Download-Checkpoint-blue?logo=huggingface)](https://huggingface.co/Choongwon/Llama-3.1-8B-Instruct_SSRG/tree/main) |
 | **Gemma2-9B-it_SSRG** | [![Checkpoint](https://img.shields.io/badge/Download-Checkpoint-blue?logo=huggingface)](https://huggingface.co/Choongwon/gemma-2-9b-it_SSRG/tree/main) |
 | **Qwen2.5-7B-VL-Instruct_SSRG** | [![Checkpoint](https://img.shields.io/badge/Download-Checkpoint-blue?logo=huggingface)](https://huggingface.co/Choongwon/Qwen2.5-VL-7B-Instruct_SSRG/tree/main) |
-
